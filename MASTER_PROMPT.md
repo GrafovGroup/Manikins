@@ -343,7 +343,9 @@ Launch complete Canadian English and natural Canadian French appropriate for Qu√
 
 Translate body content, menus, buttons, forms, validation/errors, confirmations, notifications, policy text, metadata, accessibility labels, downloads intended for both audiences, and meaningful text in graphics. Preserve brand names and technical terms where appropriate. Use a shared terminology record and check French fit in the actual design.
 
-Use stable locale routes, normally /en/ and /fr/, with a route-equivalence map and localized slugs where useful. Switching language should open the corresponding page, not send every visitor to the homepage. Remember a chosen language where appropriate; do not force IP-based redirects or prevent visitors from choosing.
+Open the English homepage immediately at the bare domain on every site. With separate locale routes, have the server redirect the root directly to the canonical English homepage and use that homepage as the default language destination. Omit language-choice splash pages, overlays and first-visit prompts. The root opens in English regardless of browser language, location or a saved preference.
+
+Use stable locale routes, normally /en/ and /fr/, with a route-equivalence map and localized slugs where useful. Keep a clearly labelled Fran√ßais or English link in the desktop and mobile header that opens the equivalent page in the other language. Honour direct French URLs. Test a fresh visit to the root with a French-language browser, a direct French deep link, and a round trip using the language switch.
 
 Implement correct document language, fully qualified reciprocal en-CA/fr-CA hreflang alternates including self references, and a sensible x-default where applicable. Each genuine translated page normally has its own self-canonical URL. Do not canonicalize all French pages to English. Generate alternates only for real equivalent pages that exist.
 
